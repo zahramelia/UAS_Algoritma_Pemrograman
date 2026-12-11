@@ -1,0 +1,4 @@
+HASIL PENGOLAHAN NILAI SISWA
+============================
+Jumlah seluruh nilai: 853
+Rata-rata nilai: 85.3
